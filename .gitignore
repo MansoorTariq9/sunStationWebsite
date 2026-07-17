@@ -1,0 +1,7 @@
+# Node / build tooling used to render the birthday card video
+node_modules/
+package.json
+package-lock.json
+
+# Local scratch/working files
+scratchpad/
